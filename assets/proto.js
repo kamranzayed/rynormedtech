@@ -89,7 +89,7 @@
     });
     observer.observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['aria-label', 'placeholder'] });
   };
-  const I18N_V = '82ab2455c6';
+  const I18N_V = '309f2eb4d0';
   let dictLoading;
   const loadDict = () => dictLoading ||= window.RYNOR_HI ? Promise.resolve() : new Promise(resolve => {
     const tag = document.createElement('script');

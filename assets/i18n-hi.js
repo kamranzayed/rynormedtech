@@ -230,7 +230,7 @@ window.RYNOR_HI = {
   'Thanks! You’re on the update list.': 'धन्यवाद! आप अपडेट सूची में जुड़ गए हैं।',
   // About: company facts; Supplies: range intro; 404 page
   'RYNOR at a glance.': 'एक नज़र में RYNOR।', 'The essentials about who we are and where we stand today.': 'हम कौन हैं और आज कहाँ खड़े हैं, इसकी मुख्य बातें।',
-  'Based in': 'स्थित', 'India': 'भारत', 'What we are developing': 'हम क्या विकसित कर रहे हैं',
+  'Based in': 'स्थित', 'Hyderabad, Telangana, India': 'हैदराबाद, तेलंगाना, भारत', 'Incorporated': 'स्थापना', '30 November 2025': '30 नवंबर 2025', 'India': 'भारत', 'What we are developing': 'हम क्या विकसित कर रहे हैं',
   'An automated peritoneal dialysis (APD) machine and a complete range of peritoneal dialysis (PD) supplies for CAPD and APD.': 'एक ऑटोमेटेड पेरिटोनियल डायलिसिस (एपीडी) मशीन और सीएपीडी व एपीडी के लिए पेरिटोनियल डायलिसिस (पीडी) सप्लाई की पूरी रेंज।',
   'Where we are today': 'आज हम कहाँ हैं', 'The APD machine is preparing for clinical trials. Our supplies are not available to order yet.': 'एपीडी मशीन क्लिनिकल ट्रायल की तैयारी में है। हमारी सप्लाई अभी ऑर्डर के लिए उपलब्ध नहीं है।',
   'About our PD supply range': 'हमारी पीडी सप्लाई रेंज के बारे में',

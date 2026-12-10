@@ -1,0 +1,22 @@
+# RYNOR Medtech
+
+> RYNOR Med Tech Private Limited is an Indian medical device company based in Hyderabad, Telangana (incorporated 30 November 2025), developing an automated peritoneal dialysis (APD) machine and a complete range of peritoneal dialysis (PD) supplies for CAPD and APD, designed to work together. The APD machine is preparing for clinical trials. The supplies are not available to order yet. RYNOR does not make haemodialysis products.
+
+## Main pages
+
+- [Home](https://www.rynormedtech.com/): overview of the APD machine, the PD supply range and the road ahead
+- [PD supplies](https://www.rynormedtech.com/supplies.html): CAPD dialysis fluid bags (2 L), APD dialysis fluid bags (5 L), CAPD tubing, APD tubing set, PD transfer sets, planned PD catheters, mini-caps and cleaning supplies, each with its availability status
+- [PD at home](https://www.rynormedtech.com/pd-at-home.html): patient education on peritoneal dialysis at home, APD and CAPD, with an FAQ and references
+- [For doctors](https://www.rynormedtech.com/doctors.html): clinical collaboration and brochure requests
+- [For investors](https://www.rynormedtech.com/investors.html): vision and investor deck requests
+- [About RYNOR](https://www.rynormedtech.com/about.html): company facts and how to work with RYNOR
+
+## Contact
+
+- Email: syedkamran@rynormedtech.com
+- LinkedIn: https://www.linkedin.com/company/rynor-medtech/
+
+## Notes
+
+- RYNOR makes no claims of certifications, approvals, clinical outcomes, prices or launch dates.
+- Information on this site is general education, not medical advice.

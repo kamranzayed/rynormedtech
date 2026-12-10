@@ -89,7 +89,7 @@
     });
     observer.observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['aria-label', 'placeholder'] });
   };
-  const I18N_V = '82ab2455c6';
+  const I18N_V = '8784b11b94';
   let dictLoading;
   const loadDict = () => dictLoading ||= window.RYNOR_HI ? Promise.resolve() : new Promise(resolve => {
     const tag = document.createElement('script');
@@ -142,7 +142,7 @@
       <div><span class="footer-brand"><img src="assets/brand/rynor-logo-light.png" width="760" height="239" alt="RYNOR Medtech"></span><p style="font-size:14px;color:#b7c9d8;max-width:300px">An Indian company developing an automated peritoneal dialysis machine and a complete PD supply range.</p></div>
       <div><h4>Explore</h4><a href="index.html#machine">Our machine</a><a href="supplies.html">Supplies</a><a href="pd-at-home.html">PD at home</a><a href="about.html">About RYNOR</a></div>
       <div><h4>Partners</h4><a href="doctors.html">For doctors</a><a href="investors.html">For investors</a><a href="supplies.html#distributors">Distributors</a><a href="privacy.html">Privacy notice</a></div>
-      <div><h4 data-i18n="foot.updates">Get development updates</h4><p style="font-size:13.5px;color:#b7c9d8">Occasional, verified progress news. No spam.</p><form class="signup" data-signup><input type="email" required placeholder="Your email" aria-label="Your email"><button class="btn teal small" type="submit">Join</button></form><a href="mailto:${EMAIL}" style="margin-top:14px">${EMAIL}</a></div>
+      <div><h4 data-i18n="foot.updates">Get development updates</h4><p style="font-size:13.5px;color:#b7c9d8">Occasional, verified progress news. No spam.</p><form class="signup" data-signup><input type="email" required placeholder="Your email" aria-label="Your email"><button class="btn teal small" type="submit">Join</button></form><a href="mailto:${EMAIL}" style="margin-top:14px">${EMAIL}</a><a href="https://www.linkedin.com/company/rynor-medtech/" target="_blank" rel="noopener">LinkedIn</a></div>
     </div>
     <div class="footer-bottom"><span>© 2026 RYNOR Medtech · <a href="privacy.html" style="display:inline;padding:0;color:inherit;text-decoration:underline">Privacy</a></span><span>The RYNOR APD machine is in development and not for sale. General information, not medical advice.</span></div>
   </div></footer>
